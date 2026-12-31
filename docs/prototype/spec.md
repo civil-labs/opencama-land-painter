@@ -399,7 +399,6 @@ A job writes these from one version of a project:
 - **The Python image** is distributed under AGPL-3.0's terms, with the licenses and
   links to the exact source of the module, openavmkit and the worker. The app's
   footer has the same links and credits the original.
-- **A commercial deployment** gets its author's permission first (owner).
 - **Not settled:** the module doesn't exist, and this hasn't been agreed with its
   author. A lawyer should confirm the arrangement, since the backend calls this
   service directly and more often than Model Runner's calls its worker.
